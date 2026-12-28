@@ -1,0 +1,11 @@
+Internship Guide
+
+Working hours are 9 am to 6 pm, Monday to Friday. Interns should log their daily work in the task tracker before 6:30 pm each day.
+
+Each intern is assigned a mentor. The mentor reviews progress every Friday and gives feedback on the week's tasks.
+
+Leave policy: interns may take up to two days of leave per month. Leave must be informed to the mentor at least one day in advance, except in emergencies.
+
+The internship certificate is issued after successful completion of all assigned tasks and a final review with the mentor. Certificates are sent by email within seven working days of completion.
+
+Interns must submit each project as a link, preferably a public GitHub repository or a shared document link. Broken or private links are marked as not submitted.
