@@ -1,0 +1,11 @@
+AI Basics Notes
+
+Prompt engineering is the practice of writing clear instructions for a language model. A good prompt defines the role, the task, the format, and any rules the output must follow.
+
+Structured output means forcing a model to return data in a fixed format such as JSON, so that code can use it safely. Validation checks the output against a schema and rejects anything that does not match.
+
+Retrieval-augmented generation, or RAG, answers questions using your own documents instead of the model's memory. Documents are split into chunks, each chunk is converted into an embedding, and the most relevant chunks are retrieved and shown to the model as context.
+
+An embedding is a list of numbers that represents the meaning of a piece of text. Texts with similar meaning have embeddings that are close to each other, which is how retrieval finds relevant passages.
+
+Chunking means splitting a long document into smaller overlapping pieces. Overlap helps because an answer that sits across a chunk boundary is still captured in at least one chunk.
